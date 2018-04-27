@@ -1,5 +1,3 @@
-# Home
-
 ## Note
 
 This Wiki is a quick reference and might not contain all information.
