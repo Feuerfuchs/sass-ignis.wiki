@@ -7,9 +7,9 @@ For thorough explanations about all mixins, functions and variables, check the [
 
 ## Pages
 
-- [BEM](/BEM)
-- [Smoother background gradients](/Smoother-background-gradients)
-- [Context stacks](/Context-stacks)
-- [Property trees](/Property-trees)
-- [Fluid properties](/Fluid-properties)
-- [Modular scales](/Modular-scales)
+- [BEM](BEM)
+- [Smoother background gradients](Smoother-background-gradients)
+- [Context stacks](Context-stacks)
+- [Property trees](Property-trees)
+- [Fluid properties](Fluid-properties)
+- [Modular scales](Modular-scales)
