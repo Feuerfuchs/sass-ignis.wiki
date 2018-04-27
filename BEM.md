@@ -1,5 +1,3 @@
-# BEM
-
 Ignis' main feature is its BEM system which was developed over the course of two years. Features include:
 
 - Full [BEM](https://en.bem.info/) and [BEMIT](https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/) support, i.e. namespaced blocks, suffixes, states, and so on.
