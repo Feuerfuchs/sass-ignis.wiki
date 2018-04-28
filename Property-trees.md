@@ -1,4 +1,4 @@
-Property trees are basically global maps that are immutable as long as you just use the intended functions.
+Property trees are basically global nested maps that are immutable as long as you just use the intended functions.
 
 It's a very simple feature, but it makes managing large sets of structured data much easier.
 
