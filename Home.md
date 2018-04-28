@@ -6,7 +6,7 @@ For thorough explanations about single mixins, functions and variables, check th
 ## Pages
 
 - [BEM](BEM)
-- [Smoother background gradients](Smoother-background-gradients)
+- [Easing background gradients](Easing-background-gradients)
 - [Context stacks](Context-stacks)
 - [Property trees](Property-trees)
 - [Fluid properties](Fluid-properties)
