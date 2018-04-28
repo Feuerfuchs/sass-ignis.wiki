@@ -91,7 +91,7 @@ An easing gradient which starts with black and smoothly fades to transparent.
         linear,
         to top,
         #000,
-        in-out-sine,
+        ease-in-out-sine,
         transparent
     );
 }
