@@ -1,7 +1,7 @@
 ## Note
 
 This Wiki is a quick reference and might not contain all information.
-For thorough explanations about single mixins, functions and variables, check the [SassDoc documentation](https://ignis-doc.feuerfuchs.eu/).
+For thorough explanations about single mixins, functions and variables, check the [SassDoc documentation](https://feuerfuchs.github.io/sass-ignis/).
 
 ## Pages
 
