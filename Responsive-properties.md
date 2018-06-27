@@ -17,7 +17,7 @@ Ignis provides mixins that can apply this concept to any property that accepts a
 
 | Variable                            | Description                                                           | Default value |
 | ----------------------------------- | --------------------------------------------------------------------- | ------------- |
-| `$ig-responsive-support-named-viewports` | If true, named viewports will be supported if a compatible $breakpoints map exists. This is the case for [include-media](https://include-media.com/), for example. | true          |
+| `$ig-responsive-support-named-viewports` | If true, named viewports will be supported if a compatible $breakpoints map exists. This is the case with [include-media](https://include-media.com/), for example. | true          |
 
 ## Examples
 
