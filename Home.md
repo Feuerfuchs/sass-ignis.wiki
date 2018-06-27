@@ -9,5 +9,5 @@ For thorough explanations about single mixins, functions and variables, check th
 - [Easing background gradients](Easing-background-gradients)
 - [Context stacks](Context-stacks)
 - [Property trees](Property-trees)
-- [Fluid properties](Fluid-properties)
+- [Responsive properties](Responsive-properties)
 - [Modular scales](Modular-scales)
